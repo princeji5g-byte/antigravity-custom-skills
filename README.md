@@ -7,7 +7,7 @@ A curated, sanitized, open-source collection of **19 custom AI Agent Skills** (`
 ## Skills Included (19 Custom Skills)
 
 ### Video Production & VFX (3)
-- **[dangerous-vfx-editor](./skills/dangerous-vfx-editor/SKILL.md)** *(also standalone: [dangerous-vfx-editor](https://github.com/princeji5g-byte/dangerous-vfx-editor))* — 38 named VFX/transitions, 12 cropping styles, 117-video catalog, Python/OpenCV/NumPy/FFmpeg cookbook, multi-AI workflow (`ChatGPT`, `Gemini`, image-gen, CDP, `yt-dlp`).
+- **[dangerous-vfx-editor](./skills/dangerous-vfx-editor/SKILL.md)** *(also standalone: [dangerous-vfx-editor](https://github.com/princeji5g-byte/dangerous-vfx-editor))* — **v2.0 Anti-Template** (`CREATIVE_DNA.json`): 8 audio worlds, 8 color worlds, 6 archetypes, 48 named VFX/transitions (organic non-diagonal + blade + 2.5D depth), 12 cropping styles, 117-video catalog & multi-AI workflow.
 - **[hybrid-gpu-video-studio](./skills/hybrid-gpu-video-studio/SKILL.md)** — Hardware-tuned video production router (`h264_amf` / low-RAM guard), documentary motion graphics & voice-direction references (text/scripts only; no bundled third-party binaries).
 - **[youtube-shorts-viral-revival](./skills/youtube-shorts-viral-revival/SKILL.md)** — High-retention Shorts metadata & `2.5s` scroll-stop hook standards.
 
